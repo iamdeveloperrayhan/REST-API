@@ -77,13 +77,13 @@ The API is designed following REST principles and can easily be integrated with 
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/iamdeveloperrayhan/REST-API.git
 ```
 
 Go to project
 
 ```bash
-cd your-project-folder
+cd REST-API
 ```
 
 ---
